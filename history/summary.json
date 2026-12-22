@@ -4,17 +4,17 @@
     "url": "https://omnivore.m1xxos.online",
     "icon": "https://icons.duckduckgo.com/ip3/omnivore.m1xxos.online.ico",
     "slug": "omnivore",
-    "status": "down",
-    "uptime": "96.26%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.65%",
+    "status": "up",
+    "uptime": "96.20%",
+    "uptimeDay": "51.66%",
+    "uptimeWeek": "93.09%",
+    "uptimeMonth": "98.41%",
+    "uptimeYear": "95.52%",
     "time": 726,
-    "timeDay": 528,
-    "timeWeek": 636,
-    "timeMonth": 662,
-    "timeYear": 687,
+    "timeDay": 557,
+    "timeWeek": 610,
+    "timeMonth": 661,
+    "timeYear": 689,
     "dailyMinutesDown": {
       "2026-02-03": 42,
       "2026-03-04": 265,
@@ -43,7 +43,8 @@
       "2026-06-05": 64,
       "2026-06-08": 234,
       "2026-11-08": 550,
-      "2026-11-07": 63
+      "2026-11-07": 63,
+      "2026-12-22": 696
     }
   }
 ]
